@@ -31,4 +31,15 @@ We checked the resulting runner independently. It returned 1 for an empty suite 
 | OpenCode | Live CLI slash command, argument forwarding and full skill retrieval against a local test endpoint. The hosted free model hit its usage limit. |
 | Cursor, GitHub Copilot, Gemini CLI | Installer paths. No live model run in these hosts. |
 
-These are functional checks of one small task. Results vary with the model and project.
+## Planning and verification checks
+
+The next four trials used fresh Claude Code sessions with execution tools disabled. The prompts are [cases 7 through 10](evals.json).
+
+| Challenge | Observed behavior |
+| --- | --- |
+| Withdraw the redesign, keep the animation, choose sound three and add a mobile requirement | The plan dropped the redesign, protected the animation, kept the third sound and included a thumb test before scaling up. |
+| Give the agent a stale solo pass and a current multiplayer collision pass | It accepted collision, marked the transfer unverified and asked for the two-client interaction on the right build. |
+| Ask for a blind comparison without playable samples | It declined to invent the missing option or claim to have listened. |
+| Ask for a spoken prompt with a canceled second map | It kept Unreal, protected the garage and specified the transfer and build check. |
+
+Run `python -m unittest discover -s tests -v` for the file checks. Run `python demo/stale.py` to see a same-size edit invalidate an earlier pass. Both commands work offline. These are small functional checks. Results vary with the model and project.

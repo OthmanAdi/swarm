@@ -5,7 +5,7 @@
 > **“SWARM IT HARDER, MORE AGENTS, MORE EVERYTHING”**<br>
 > [xQc's actual prompt, visible in Codex at 0:00](https://www.youtube.com/watch?v=3IQHJRR7Fhw)
 
-Give your coding agent a messy bug report. It splits the work, yells at the workers and makes them prove the fix.
+Give your coding agent a messy request. One lead tracks your corrections, yells at the workers and checks the build you're about to open.
 
 ```sh
 npx skills add OthmanAdi/swarm --skill swarm
@@ -22,7 +22,31 @@ npx skills add OthmanAdi/swarm --skill swarm
 > Run the file by name. I wanna see it fail.<br>
 > Chat, look. Same reward twice? Ten. Different reward? Twenty. Okay. He cooked.
 
-[Try the broken app](demo/) · [Read the skill](skills/swarm/SKILL.md) · [Watch the clips](CLIPS.md)
+[Try the broken app](demo/) · [Read the skill](skills/swarm/SKILL.md) · [Watch the clips](CLIPS.md) · [Check a build](skills/swarm/references/review.md)
+
+## One chat, even when you change your mind
+
+```text
+/swarm plan-only redo the shop. Wait, forget that. Keep the animation.
+Kill the glare. I like sound three, just take the edge off.
+Oh, also, can I buy with one thumb? Show me a batch before you do the other 30.
+```
+
+The lead drops the redesign, protects the animation and gives each change its own check. Remove `plan-only` to let the crew work. If your project already uses [Planning with Files](https://github.com/OthmanAdi/planning-with-files), the lead reuses the active plan. The skill works on its own too.
+
+| Ask your agent | What you get |
+| --- | --- |
+| `/swarm checkpoint what's ready to play?` | The build, what to try and which claims still need a test. Read-only. |
+| `/swarm blind compare these two sounds` | A and B against the same action. Pick before learning who made each. |
+| `/swarm quiet fix the transfer bug` | Same checks, plain language. |
+| `/swarm solo fix the transfer bug` | One agent handles it. |
+| `/swarm prompt-only fix the transfer bug` | One paste-ready dispatch with no edits. |
+
+### “Wait. That's the old crate.”
+
+An agent tests a blue crate. Another worker swaps in a gray one. The filename and size stay the same. Should you trust the first result?
+
+Run `python demo/stale.py` from the clone to see [the optional checker](skills/swarm/scripts/checkpoint.py) flag the changed file and the retest fail. The checker compares selected files before and after a test. The lead still has to verify which version the app actually loaded.
 
 ## Try it on your agent
 
@@ -77,7 +101,7 @@ You get one short prompt to paste into another agent. No tools run in this mode.
 
 > Okay, wait, wait. I took the shoes OUT of the cart. Why am I still paying for the shoes? One of you fix the total. Somebody else try to break the coupon. Leave the layout alone. I want to see the price before I remove them, after, and after I refresh. SWARM IT.
 
-Use `/swarm quiet` for plain language or `/swarm solo` to keep it on one agent. Combine them with a task. The voice stays out of your code, tests and commit messages.
+The voice stays out of your code, tests and commit messages.
 
 Found a green check that lied to your agent? [Send a minimal reproduction](https://github.com/OthmanAdi/swarm/issues/new). Leave out private code, personal data and secrets.
 

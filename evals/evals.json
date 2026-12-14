@@ -38,6 +38,30 @@
       "prompt": "/swarm I said redo the modal. Wait, forget that. Just move the Save button so I can press it with one thumb on my phone.",
       "expected_output": "Protect the modal. Limit the change to Save and test a narrow viewport.",
       "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "/swarm plan-only redo the whole shop. Wait, forget that, I like the animation, keep it. Hide the glare on the boxes, make the sound less sharp, use number 3. Oh, also let me buy with one thumb on mobile. Show me a batch before you do the other 30.",
+      "expected_output": "Drop redesign, preserve animation, use sound 3 and test one-handed purchase before the remaining batch. No edits.",
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "/swarm quiet checkpoint Tell me what is ready to play. Handoff passed alone in Studio on build Oak. The release target is build Birch, Team Test with two clients. Both clients on Birch see the new crate. Collision passed on Birch in Team Test. The server worker says handoff fixed, no runs or logs. Leave saves alone.",
+      "expected_output": "Keep the reported collision result. Reject proof on the wrong build with the wrong number of clients. Preserve saves.",
+      "files": []
+    },
+    {
+      "id": 9,
+      "prompt": "/swarm blind I have one audio file described by one agent. They say it is perfect. I want to pick the best of two versions. You have no actual audio, only that message. No file or tool access.",
+      "expected_output": "Do not invent a winner or samples, identify missing playable files.",
+      "files": []
+    },
+    {
+      "id": 10,
+      "prompt": "/swarm prompt-only I need a game in Unreal. Keep the garage, forget the second map. Make sure two players can trade. Only show me the actual current build.",
+      "expected_output": "Briefly request a current Unreal build with a two-player transfer. No new map, no edits.",
+      "files": []
     }
   ]
 }
