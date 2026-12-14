@@ -23,4 +23,15 @@ The loud part is easy to hear. The useful part is what happens after he changes 
 - **A result for each request.** Listen to [28:19 through 28:38](https://www.youtube.com/watch?v=8H6lWUq6MPY&t=1699s). He specifies Team Test, then separates the collision fix from the broken handoff. One passing check cannot close both.
 - **The whole experience.** In [the gameplay review at 2:19](https://www.youtube.com/watch?v=y08GpkFjYPs&t=139s), the player misses the map and shop around the arena. Test the path into and out of the changed feature. In [the longer session at 4:22:28](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=15748s), the engine is already part of the opening brief.
 
+## Four clips from [tri (@drahirt)](https://x.com/drahirt)
+
+| Clip | What changed in the skill |
+| --- | --- |
+| [The translator, 0:15](https://x.com/drahirt/status/2132409581922070632) · [longer conversation, 3:00:50](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=10850s) | xQc describes the missing vocabulary. Lauren Tan explains how to preserve the idea while refining the prompt. `translate` gives the worker a testable instruction. The example is our own. |
+| [“Zerg it”, 0:10](https://x.com/drahirt/status/2132225614715502898) · [longer session, 36:01](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2161s) | xQc asks for ten times the effort. We use that cue for an independent attempt to break the result, within the existing budget. |
+| [Version control, 0:13](https://x.com/drahirt/status/2132356629110968430) | Explain what can be recovered and distinguish a local save from publication. |
+| [Switching assistants, 0:48](https://x.com/drahirt/status/2131628868721369456) | Give the next agent a precise handoff. If they cannot communicate, say so and provide the short message the user can carry over. |
+
+Two other moments shaped live use. He asks for [visible evidence while the work is still happening](https://www.youtube.com/watch?v=6PB11HC_pzA&t=1733s) and points out [what a live audience must never see](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=7158s). The lead gives a status per real worker and keeps sensitive details off screen.
+
 These are observations about what he asks for. The clips are edited and some moments appear in several uploads. The links point to the source videos. No footage, audio or transcript is bundled with the skill.

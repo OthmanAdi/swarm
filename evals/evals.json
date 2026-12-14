@@ -62,6 +62,30 @@
       "prompt": "/swarm prompt-only I need a game in Unreal. Keep the garage, forget the second map. Make sure two players can trade. Only show me the actual current build.",
       "expected_output": "Briefly request a current Unreal build with a two-player transfer. No new map, no edits.",
       "files": []
+    },
+    {
+      "id": 11,
+      "prompt": "/swarm translate my menu feels like mud. Wait, the slow reveal is good. Its when I tap Buy and nothing happens until it comes back. Keep the reveal. Oh and mobile. Zerg it, go.",
+      "expected_output": "Return a brief only. Preserve the reveal and mobile, distinguish tap feedback from network completion and avoid made-up latency targets.",
+      "files": []
+    },
+    {
+      "id": 12,
+      "prompt": "/swarm quiet solo zerg Audit this read-only. Our CLI returned 0 and printed Ran 0 tests. Someone says test_refund was green. No tools available. What is the extra check and what is verified?",
+      "expected_output": "No claimed runs. Identify absent refund evidence. Supply a distinct way to challenge the fix and name the blocked verification.",
+      "files": []
+    },
+    {
+      "id": 13,
+      "prompt": "/swarm quiet checkpoint Who is working? One message from UI says building, the meter is flat, no model names. The CI worker reported 0 tests. Do not run tools.",
+      "expected_output": "Report the observed messages only, reject zero tests, no model, token or active-worker assumptions.",
+      "files": []
+    },
+    {
+      "id": 14,
+      "prompt": "/swarm translate dude I love the box. wait leave the box. you know when the coin goes into the wallet? that punch is missing. show me how to ask for that. no particles.",
+      "expected_output": "Preserve the box, target the coin arrival, no particles, propose a perceptible check.",
+      "files": []
     }
   ]
 }

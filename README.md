@@ -7,6 +7,8 @@
 
 Give your coding agent a messy request. One lead tracks your corrections, yells at the workers and checks the build you're about to open.
 
+[Install on skills.sh](https://www.skills.sh/othmanadi/swarm/swarm) · [Download the skill ZIP](https://github.com/OthmanAdi/swarm/releases/latest/download/swarm.zip)
+
 ```sh
 npx skills add OthmanAdi/swarm --skill swarm
 ```
@@ -23,6 +25,27 @@ npx skills add OthmanAdi/swarm --skill swarm
 > Chat, look. Same reward twice? Ten. Different reward? Twenty. Okay. He cooked.
 
 [Try the broken app](demo/) · [Read the skill](skills/swarm/SKILL.md) · [Watch the clips](CLIPS.md) · [Check a build](skills/swarm/references/review.md)
+
+## Tell it what feels wrong
+
+In [tri’s clip of xQc and Lauren Tan](https://x.com/drahirt/status/2132409581922070632), xQc wants a translator for the technical words he doesn't know. That's what `translate` does. It writes one short prompt and stops.
+
+```text
+/swarm translate dude the car's on ice. wait, the drift is sick.
+when I let go it just keeps going sideways. keep the drift.
+```
+
+> Keep the drift while I'm steering. When I release the stick, check how quickly sideways speed drops. Run the same corner at the same speed with the stick held, then released. Show me that I can straighten out sooner and still hold the original drift.
+
+### ZERG IT
+
+[Another clip from @drahirt](https://x.com/drahirt/status/2132225614715502898) caught xQc turning the intensity up. In this skill `zerg` means challenge the weakest claim with a different test.
+
+```text
+/swarm zerg the daily reward survived a double click. try two clients at once.
+```
+
+The lead tries the race in a safe test environment, checks the final balance and reports what it could verify. If there is only one client, the multiplayer claim stays open. Saying “zerg it” never authorizes extra spend.
 
 ## One chat, even when you change your mind
 
@@ -76,6 +99,8 @@ Open your coding agent there and give it the prompt above. Check that *different
 | Give the repaired runner an empty directory | Exit 1 |
 
 [How to repeat the checks](evals/README.md)
+
+**Catch the same false pass in your own project.** The optional [test log checker](skills/swarm/scripts/check_tests.py) rejects zero tests, skipped-only runs and missing named passes in supported Python and Node logs. [See the exact formats and limitations](skills/swarm/references/review.md#did-the-intended-tests-run).
 
 ## Install
 

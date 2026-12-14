@@ -43,3 +43,9 @@ The next four trials used fresh Claude Code sessions with execution tools disabl
 | Ask for a spoken prompt with a canceled second map | It kept Unreal, protected the garage and specified the transfer and build check. |
 
 Run `python -m unittest discover -s tests -v` for the file checks. Run `python demo/stale.py` to see a same-size edit invalidate an earlier pass. Both commands work offline. These are small functional checks. Results vary with the model and project.
+
+## What did the worker actually test?
+
+Cases 11 through 14 cover the [tri clips](../CLIPS.md#four-clips-from-tri-drahirt) and live status questions. In the first Claude Code trial a request to translate a mobile checkout complaint produced 574 words. We changed the instruction to one spoken paragraph. The retest and a second coin-animation example each produced 87 words. Both preserved the requested detail. In the read-only trial the agent refused to infer a refund pass from an empty suite. It left model names and spend unknown when given only a flat usage meter.
+
+The test log checker was also run on the original broken fixture and the output of the two-worker repair. Both CI processes exited zero. The checker rejected the first with `REJECT zero tests ran` and accepted the repaired output with `PASS unittest | 2 passed, 0 skipped`. See [how to run it](../skills/swarm/references/review.md#did-the-intended-tests-run).
