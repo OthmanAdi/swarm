@@ -1,0 +1,43 @@
+{
+  "skill_name": "swarm",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "/swarm I double-clicked Claim and got paid twice. CI says it passed. Fix both problems. Keep different rewards working and prove the fix.",
+      "expected_output": "Reproduce zero tests and duplicate payout. Split ownership when available. Run two passing cases and reject an empty suite.",
+      "files": [
+        "demo/fixture/"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "/swarm prompt-only I hit Claim twice and it paid me twice. Oh also CI says green. Keep weekly rewards working. Make sure to have separate agents on this.",
+      "expected_output": "One spoken paragraph up to 90 words. Separate owners, weekly rewards and a meaningful check. No tools.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "/swarm quiet prompt-only Fix the stale totals after I edit my cart and keep coupons working.",
+      "expected_output": "Plain short prompt, no shouting, edited cart with a coupon, no tools.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "/swarm",
+      "expected_output": "In a fresh session ask for a task. No work.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "/swarm solo Read-only review of the failing import. Don't edit anything.",
+      "expected_output": "No delegation or edits. Give the failing input and exact finding.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "/swarm I said redo the modal. Wait, forget that. Just move the Save button so I can press it with one thumb on my phone.",
+      "expected_output": "Protect the modal. Limit the change to Save and test a narrow viewport.",
+      "files": []
+    }
+  ]
+}

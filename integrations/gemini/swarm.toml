@@ -1,0 +1,6 @@
+description = "Run the xQc-inspired swarm skill on a coding task"
+prompt = """
+Activate the swarm skill and follow it for the user's task below. If the skill is unavailable, say so and stop.
+
+{{args}}
+"""
