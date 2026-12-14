@@ -55,7 +55,7 @@ Open your coding agent there and give it the prompt above. Check that *different
 
 ## Install
 
-Run the installer in your project and select the agents you use. Add `-g` to install for your user account. Check for an existing skill called `swarm` before installing. [Manual setup and slash commands](integrations/README.md) are available too.
+Run the installer in your project and select the agents you use. Add `-g` to install for your user account. Check for an existing skill called `swarm` before installing. You can also [download the skill ZIP](https://github.com/OthmanAdi/swarm/releases/latest/download/swarm.zip) and follow the [manual setup guide](integrations/README.md).
 
 | Your coding agent | Start here |
 | --- | --- |

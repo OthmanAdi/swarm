@@ -14,4 +14,21 @@ On 14 December 2026 a Codex lead ran the broken example, dispatched separate wal
 
 A Claude Code prompt-only trial initially rambled for 464 words. After tightening the skill, the same request produced 84 words in one turn. Quiet mode kept the coupon check, and an empty invocation asked for the task.
 
-In a separate live Claude Code run, two workers fixed the example and both tests passed. Its first discovery fix replaced the default test pattern, which could miss other tests in a larger project. We added an explicit requirement to preserve existing patterns. Treat this as a functional check of one small task. Results vary with the model and project.
+In a separate live Claude Code run, two workers fixed the example and both tests passed. Its first discovery fix replaced the default test pattern, which could miss other tests in a larger project. We added an explicit requirement to preserve existing patterns.
+
+On a fresh run, Claude Code dispatched two workers. Here is the start of the actual order it gave the CI worker.
+
+> Okay, CI guy, CI guy. What do you mean it passed? It ran ZERO tests, dude. Zero. "NO TESTS RAN" and it walks out with exit code 0 like it did something.
+
+We checked the resulting runner independently. It returned 1 for an empty suite and 1 for the original broken wallet. A third test named `test_existing` in `test_old.py` ran alongside both reward cases. All three passed on the repaired wallet.
+
+## Host coverage
+
+| Host | What was verified |
+| --- | --- |
+| Claude Code | Real slash invocation, worker calls, file changes and test runs |
+| Codex | Skill discovery and a hands-on two-worker run led from Codex |
+| OpenCode | Live CLI slash command, argument forwarding and full skill retrieval against a local test endpoint. The hosted free model hit its usage limit. |
+| Cursor, GitHub Copilot, Gemini CLI | Installer paths. No live model run in these hosts. |
+
+These are functional checks of one small task. Results vary with the model and project.

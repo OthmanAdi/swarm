@@ -10,7 +10,7 @@ From your target project, choose the agents you want. This example selects all s
 npx skills add OthmanAdi/swarm --skill swarm -a claude-code -a codex -a opencode -a cursor -a github-copilot -a gemini-cli
 ```
 
-Alternatively, copy the **whole** `skills/swarm` directory from this repository into your project's `.agents/skills/` directory, or `.claude/skills/` for Claude Code. The result should end in `skills/swarm/SKILL.md`. Start a new session. For a user install, put the same folder under `~/.agents/skills/` or `~/.claude/skills/`.
+Alternatively, copy the **whole** `skills/swarm` directory from this repository or the `swarm` folder in the release ZIP into your project's `.agents/skills/` directory, or `.claude/skills/` for Claude Code. The result should end in `skills/swarm/SKILL.md`. Start a new session. For a user install, put the same folder under `~/.agents/skills/` or `~/.claude/skills/`.
 
 ## Claude Code
 
