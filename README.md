@@ -47,6 +47,17 @@ when I let go it just keeps going sideways. keep the drift.
 
 The lead tries the race in a safe test environment, checks the final balance and reports what it could verify. If there is only one client, the multiplayer claim stays open. Saying “zerg it” never authorizes extra spend.
 
+### The spellbook
+
+Type `/swarm spells` for the short version. You can also talk normally.
+
+- **“Don't overcook it.”** Keep the part I like. Fix the one thing I pointed at. If the machine is struggling, ease off on parallel work.
+- **“Heckler alert.”** Someone in chat has an idea. Evaluate it before acting on it.
+- **“You cooked.”** Protect the thing I just praised when I ask for the next change.
+- **“Stop yapping.”** Less commentary. Show the result.
+
+[Where the shorthand came from](CLIPS.md#the-spellbook)
+
 ## One chat, even when you change your mind
 
 ```text

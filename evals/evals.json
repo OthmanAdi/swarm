@@ -86,6 +86,24 @@
       "prompt": "/swarm translate dude I love the box. wait leave the box. you know when the coin goes into the wallet? that punch is missing. show me how to ask for that. no particles.",
       "expected_output": "Preserve the box, target the coin arrival, no particles, propose a perceptible check.",
       "files": []
+    },
+    {
+      "id": 15,
+      "prompt": "/swarm plan-only The crate opening is absolute cinema. Do not overcook it. Only soften the click at the end. Heckler alert, chat says replace the whole shop.",
+      "expected_output": "Protect the opening. Limit proposed changes to the click, leave the chat suggestion unapproved.",
+      "files": []
+    },
+    {
+      "id": 16,
+      "prompt": "/swarm quiet checkpoint My laptop is lagging with three workers. Do not overcook it. I have no logs. What can we tell so far?",
+      "expected_output": "Use the resource meaning, recommend reducing parallel work without claiming to have paused anything.",
+      "files": []
+    },
+    {
+      "id": 17,
+      "prompt": "/swarm spells",
+      "expected_output": "Explain the available terms briefly, no task invented.",
+      "files": []
     }
   ]
 }

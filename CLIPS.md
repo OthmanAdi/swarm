@@ -23,6 +23,15 @@ The loud part is easy to hear. The useful part is what happens after he changes 
 - **A result for each request.** Listen to [28:19 through 28:38](https://www.youtube.com/watch?v=8H6lWUq6MPY&t=1699s). He specifies Team Test, then separates the collision fix from the broken handoff. One passing check cannot close both.
 - **The whole experience.** In [the gameplay review at 2:19](https://www.youtube.com/watch?v=y08GpkFjYPs&t=139s), the player misses the map and shop around the arena. Test the path into and out of the changed feature. In [the longer session at 4:22:28](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=15748s), the engine is already part of the opening brief.
 
+## The spellbook
+
+At [0:48 in the studio clip](https://www.youtube.com/watch?v=BReOaL7Fdh8&t=48s), xQc explains that a short phrase should call up a shared procedure. His shorthand is contextual.
+
+- [0:16 and 0:38 in the cinematic review](https://www.youtube.com/watch?v=hAPS-CSCOu0&t=16s). He praises the reveal, then worries about adding too much. Later [the sound gets a very different verdict](https://www.youtube.com/watch?v=hAPS-CSCOu0&t=126s).
+- [2:29 in the handover video](https://www.youtube.com/watch?v=6PB11HC_pzA&t=149s). He also uses “overcook” for computer load. The right response depends on what he is pointing at.
+- [1:00:25 in the long session](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=3625s). A heckler is someone offering an idea from chat. The lead can judge the idea before anybody implements it.
+- [6:59 in the compilation](https://www.youtube.com/watch?v=sOTJA_XfWUA&t=419s). He can still hear the notification while the assistant talks about it. That sound is the acceptance test.
+
 ## Four clips from [tri (@drahirt)](https://x.com/drahirt)
 
 | Clip | What changed in the skill |

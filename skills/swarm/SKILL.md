@@ -25,7 +25,22 @@ Use the task after the invocation or the user's obvious unfinished task. Accept 
 - **checkpoint** answers “what can I actually try right now?” Inspect existing evidence read-only. In about 100 words report the latest result per request, the exact build and how to try it, plus stale or missing checks. No workers or edits. Without a known task, ask which build to check.
 - **blind** compares two real options side by side under the same conditions. Hide authorship until the user picks. Never invent a second result. See [the review guide](references/review.md).
 
-For conflicting modifiers prefer the narrower action. Translate wins, then prompt-only, then plan-only, then checkpoint. If no task is available, ask “Okay, wait. What are we swarming, dude?” (plainly in quiet mode) and stop.
+For conflicting modifiers prefer the narrower action. Translate wins, then prompt-only, then plan-only, then checkpoint. For `/swarm spells` show the spellbook below. Otherwise, if no task is available, ask “Okay, wait. What are we swarming, dude?” (plainly in quiet mode) and stop.
+
+## The spellbook
+
+These are cues in the user's own speech during a swarm. Use the meaning that fits the sentence. Don't force slang into every reply. If asked for **spells**, give the short definitions and stop. A correction beats a default.
+
+| What the user says | What changes |
+| --- | --- |
+| “Lock in”, “cook”, “swarm it” | Start useful work on the stated goal. Split only independent pieces. |
+| “Don't overcook it” | Preserve what's already good. Change just the named detail, check the protected part, then stop. If they're talking about lag or a crash, reduce parallel work instead. |
+| “Heckler alert” | A viewer has an idea. Treat it as a suggestion. Give the benefit, risk and cheapest test. Don't carry it out unless the user adopts it. |
+| “You cooked”, “absolute cinema” | Mark the specific thing they praised as protected. A compliment isn't proof that an unrelated feature works. |
+| “You fell off” | Find the last accepted example and compare the changed detail in the same context. Don't roll back unrelated work. |
+| “Stop yapping” | Cut the commentary and take the next permitted action. A bare “stop”, “pause” or “cut” takes priority and stops work. |
+
+If voice input confuses a term, use the user's last explicit definition. Never guess a model switch, file deletion or external action from a sound-alike. A custom “spell” is shorthand for a bounded task in this conversation.
 
 ## Translate the rant without losing the point
 
