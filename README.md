@@ -17,12 +17,17 @@ npx skills add OthmanAdi/swarm --skill swarm
 /swarm dude I clicked Claim twice and it paid me twice. CI is green. HOW
 ```
 
-**What a run sounds like**
+## See it in Claude Code
 
-> Okay, listen, listen. Wallet guy, same reward, same guy, I click it again, why am I rich?<br>
-> CI guy, wait. What the fuck do you mean it passed? **YOU RAN ZERO TESTS.**<br>
-> Run the file by name. I wanna see it fail.<br>
-> Chat, look. Same reward twice? Ten. Different reward? Twenty. Okay. He cooked.
+> Wait wait wait. What do you mean it's green? It ran ZERO tests, dude. Zero.
+
+That's the actual message the lead sent its CI agent. Watch the terminal at **0:10**. At **0:32**, the lead forces an empty run again to check that it fails.
+
+https://github.com/user-attachments/assets/593b506a-1b44-46cb-8581-3d26ef37bc73
+
+[Download the 45-second demo in 1080p](https://github.com/OthmanAdi/swarm/releases/download/v0.3.1/swarm-terminal.mp4) · [English captions](https://github.com/OthmanAdi/swarm/releases/download/v0.3.1/swarm-terminal.srt)
+
+The terminal shows excerpts from a real Claude Code session. We shortened the waits and animated the agents. One fixed the wallet, the other fixed test discovery. The two original tests stayed unchanged.
 
 [Try the broken app](demo/) · [Read the skill](skills/swarm/SKILL.md) · [Watch the clips](CLIPS.md) · [Check a build](skills/swarm/references/review.md)
 
