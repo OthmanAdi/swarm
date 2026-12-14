@@ -12,4 +12,15 @@ The opening quote in the [README](README.md) is visible on screen. The lines ins
 | [The slowdown, 0:09](https://www.youtube.com/watch?v=sfAN5zGrC2w&t=9s) | The excitement about the agent count quickly turns into a request to pause. | Give pause priority. Keep the team small and check capacity. |
 | [Show me, 1:36](https://www.youtube.com/watch?v=sOTJA_XfWUA&t=96s) | He asks to see examples of the work. | Rerun the original action and show the result. |
 
-The clips are edited and some moments appear in several uploads. The links point to the source videos. No footage, audio or transcript is bundled with the skill.
+## What changed after a second watch
+
+The loud part is easy to hear. The useful part is what happens after he changes his mind.
+
+- **One person to talk to.** He asks for [a master chat at 26:38](https://www.youtube.com/watch?v=8H6lWUq6MPY&t=1598s). In [another session at 0:04](https://www.youtube.com/watch?v=1no58p8R9xg&t=4s) he hands the job of splitting one long prompt to the coordinator. The lead keeps one list and routes corrections.
+- **A place to try the work.** At [9:50](https://www.youtube.com/watch?v=6PB11HC_pzA&t=590s) he wants a batch of models in a test room while the rest keep working. At [38:56](https://www.youtube.com/watch?v=6PB11HC_pzA&t=2336s) he gives a reporting cadence. A checkpoint should say where to look and what to try.
+- **A fair comparison.** He asks for [unlabeled side-by-side samples at 5:47](https://www.youtube.com/watch?v=6PB11HC_pzA&t=347s). Later he [rejects a set, then reconsiders the third sound at 1:36](https://www.youtube.com/watch?v=X8cpR7Z7UsM&t=96s). Keep the options identifiable so “actually, three” still means something.
+- **The right build.** He spots [old robots and crates at 1:41:07](https://www.youtube.com/watch?v=jNshDparTv8&t=6067s). At [5:32 in a different session](https://www.youtube.com/watch?v=1no58p8R9xg&t=332s) he objects to getting a browser game when he expects Unreal. Verify the running target before declaring victory.
+- **A result for each request.** Listen to [28:19 through 28:38](https://www.youtube.com/watch?v=8H6lWUq6MPY&t=1699s). He specifies Team Test, then separates the collision fix from the broken handoff. One passing check cannot close both.
+- **The whole experience.** In [the gameplay review at 2:19](https://www.youtube.com/watch?v=y08GpkFjYPs&t=139s), the player misses the map and shop around the arena. Test the path into and out of the changed feature. In [the longer session at 4:22:28](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=15748s), the engine is already part of the opening brief.
+
+These are observations about what he asks for. The clips are edited and some moments appear in several uploads. The links point to the source videos. No footage, audio or transcript is bundled with the skill.
