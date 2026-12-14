@@ -26,6 +26,22 @@ Record the **target**, **build**, **action** and **observed result** together. P
 
 For a status request, use only existing observations. Reading an old log cannot establish that the current build passed. Give the shortest route to the next decisive test. If the job is ongoing and the user wants a fix, carry out that test when authorized.
 
+## Did the intended tests run?
+
+Save stdout and stderr together from one fresh test command in a private local log. Record the runner's actual exit code immediately, before any pipe, filter or second command. The example assumes you observed zero. Substitute the actual number and test names.
+
+```sh
+python /path/to/swarm/scripts/check_tests.py ci.log --exit-code 0 --expect test_double_click_pays_once --expect test_different_rewards_both_pay
+```
+
+The [checker](../scripts/check_tests.py) uses Python 3.9+ and accepts a plain UTF-8 file or `-` for stdin. It understands one verbose Python unittest run, a clean `pytest -v --color=no` run or flat Node TAP from `node --test --test-reporter=tap`. A named expectation is a literal substring of a passing case. Use specific full names to avoid partial matches.
+
+- Exit 0 means the supplied summary, named passes, counts and exit code agree.
+- Exit 1 rejects empty, failed, all-skipped, conflicting or unrecognized evidence. Decorated logs, plugin reports, nested TAP and logs over 8 MiB may be rejected even when tests pass.
+- Exit 2 means invalid arguments or an I/O problem.
+
+It reads only the captured log. It cannot authenticate the exit code, freshness or coverage. Inspect the failure and rerun the missing case when permitted. A rejected log alone does not establish a product bug.
+
 ## Optional check for edits during review
 
 When workers can change relevant inputs between testing and handoff, use the bundled [checkpoint.py](../scripts/checkpoint.py) with Python 3.9 or newer if local writes are permitted. It is optional. A build system that already ties test results to immutable artifacts can provide the evidence directly.
