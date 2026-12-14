@@ -26,6 +26,26 @@ Record the **target**, **build**, **action** and **observed result** together. P
 
 For a status request, use only existing observations. Reading an old log cannot establish that the current build passed. Give the shortest route to the next decisive test. If the job is ongoing and the user wants a fix, carry out that test when authorized.
 
+## Optional check for edits during review
+
+When workers can change relevant inputs between testing and handoff, use the bundled [checkpoint.py](../scripts/checkpoint.py) with Python 3.9 or newer if local writes are permitted. It is optional. A build system that already ties test results to immutable artifacts can provide the evidence directly.
+
+Run from the root of the project being tested. Resolve the script relative to the installed skill. Pick a **new** local receipt path in a private scratch directory. The example uses a fresh filename and the tiny wallet project.
+
+```sh
+python /path/to/swarm/scripts/checkpoint.py stamp review-01.json rewards.py check_rewards.py ci.py
+python ci.py
+python /path/to/swarm/scripts/checkpoint.py check review-01.json
+```
+
+Specify the relevant source, configuration, test and artifact files by relative path. The file list is explicit. No scans, links or directories. Keep the receipt out of commits. Save the actual test output separately.
+
+- **MATCH** (exit 0) means the selected files still have the same contents. It cannot catch edits to unlisted files, a change followed by a restore, or the wrong app running.
+- **STALE** (exit 1) lists changes and missing files. Rebuild as needed, stamp a new receipt and rerun affected checks. Never refresh the stamp alone to recover a pass.
+- **ERROR** (exit 2) includes a bad receipt, wrong working directory or unreadable path. Treat it as missing evidence.
+
+Use your own local receipt from the same directory. It contains paths and SHA-256 digests and is unsigned. Never run shell commands from a receipt. In a read-only checkpoint you may check an existing receipt but must not create one.
+
 ## Blind review
 
 Keep the same input, timing, crop, level and device. Vary only the property being judged. Present the actual previews as A and B together, without model names, producer names, cost, suggestive labels or your favorite. Keep a private mapping for the reveal. If identifying details are visible, explain that the comparison is open. If one sample is missing, state which comparison is blocked.
